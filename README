@@ -1,0 +1,44 @@
+# Acoustic Cradle
+
+> Interactive Newton's Cradle physics & Web Audio synthesis simulation built with vanilla JavaScript.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_App-dfc18a?style=for-the-badge)](https://roumouze.github.io/acoustic-cradle/)
+![Vanilla JS](https://img.shields.io/badge/JavaScript-Vanilla-18181b?style=for-the-badge)
+![Web Audio API](https://img.shields.io/badge/Web_Audio-Synthesis-18181b?style=for-the-badge)
+![Zero Dependencies](https://img.shields.io/badge/Dependencies-None-18181b?style=for-the-badge)
+
+## Live Demo
+
+**[Try it live here → https://roumouze.github.io/acoustic-cradle/](https://roumouze.github.io/acoustic-cradle/)**
+
+## Features
+
+- **Custom Collision Physics (`physics.js`):** Real-time pendulum motion, elastic momentum transfer, and damping.
+- **Web Audio Synthesis (`audio.js`):** Procedural metallic collision sounds generated dynamically based on impact velocity—no external audio files required.
+- **Interactive Controls (`app.js`):** Grab, pull, and release one or multiple spheres directly with mouse or touch.
+- **Zero Dependencies:** Pure HTML, CSS, and JavaScript with no build step required.
+
+## Project Structure
+
+```text
+acoustic-cradle/
+├── index.html   # Main markup & canvas stage
+├── styles.css   # Layout and visual styling
+├── app.js       # Main loop, rendering & user interaction
+├── physics.js   # Pendulum dynamics & collision solver
+└── audio.js     # Real-time Web Audio API sound engine
+```
+
+## Run Locally
+
+```bash
+git clone [https://github.com/roumouze/acoustic-cradle.git](https://github.com/roumouze/acoustic-cradle.git)
+cd acoustic-cradle
+npx serve .
+```
+
+*(Alternatively, open `index.html` with VS Code **Live Server** or `python -m http.server 8000`.)*
+
+## License
+
+MIT
